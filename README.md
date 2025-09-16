@@ -65,20 +65,4 @@ All models are pre-trained and stored in the `/models` directory:
     streamlit run streamlit_app.py
    ```
 
-## ✨ Highlights
 
-- Realistic pipeline using real-world data
-- Combines **unsupervised + supervised learning**
-- Fast, interactive **Streamlit UI**
-
----
-
-## 📌 Author
-
-**Sri Harshitha Adabala**
-
----
-
-## 📎 Tags
-
-`#MachineLearning` `#CustomerSegmentation` `#EcommerceAnalytics` `#Python` `#Streamlit` `#Clustering` `#Classification`
